@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --color-brand: #1B5E32;
+  --color-brand-dark: #144726;
+  --color-brand-light: #EEF5EF;
+  --color-bg: #F3F5F2;
+  --color-amber-accent: #E09A1A;
+  --color-amber-light: #FFF1D6;
+  --color-red-accent: #C62828;
+  --color-red-light: #FDECEC;
+  --color-blue-accent: #1E4E8C;
+  --color-blue-light: #E8EEF8;
+  --color-whatsapp: #25D366;
+  --color-ink: #18201A;
+  --color-ink-secondary: #5A645B;
+  --color-border-soft: #E6EAE5;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #E7ECE6;
+    color: #18201A;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-heading, .tabular-nums {
+    font-family: var(--font-heading);
+  }
+}
+
+.card-surface {
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  border: 1px solid #E6EAE5;
+  box-shadow: 0 2px 10px -2px rgba(24, 32, 26, 0.04), 0 1px 3px rgba(24, 32, 26, 0.03);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

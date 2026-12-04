@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <rect width="192" height="192" rx="40" fill="#1B5E32" />
+  <path d="M96 42 C82 32, 68 38, 74 52 C82 54, 92 48, 96 42 Z" fill="#7AD96E" />
+  <path d="M96 42 C110 32, 124 38, 118 52 C110 54, 100 48, 96 42 Z" fill="#A5EA9B" />
+  <text x="96" y="132" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, sans-serif" font-weight="800" font-size="74" fill="#FFFFFF" letter-spacing="-2">NA</text>
+</svg>
